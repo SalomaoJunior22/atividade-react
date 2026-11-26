@@ -1,16 +1,41 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Minha Primeira Aplicação React
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Projeto desenvolvido como atividade prática de Introdução ao React, utilizando Vite.
 
-## React Compiler
+O objetivo é aprender JSX, componentes funcionais, reutilização de código e Props.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tecnologias utilizadas
 
-## Expanding the Oxlint configuration
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Componentes desenvolvidos
+
+- Header: apresenta o título da aplicação.
+- Footer: apresenta o rodapé.
+- Card: recebe informações através de Props.
+- Lista: recebe um array de textos e utiliza .map() para renderizar os itens, com key única.
+
+## Reflexão: JavaScript imperativo e React declarativo
+
+A programação imperativa consiste em indicar passo a passo como o computador deve realizar uma tarefa. No JavaScript puro, podemos manipular diretamente o DOM para criar e modificar elementos.
+
+Já a programação declarativa consiste em descrever como queremos que a interface apareça. O React fica responsável por atualizar a interface conforme os dados mudam.
+
+O Virtual DOM é uma representação virtual da interface. O React compara as alterações entre versões dessa representação e atualiza no DOM real apenas as partes necessárias, evitando modificações desnecessárias e otimizando as atualizações da página.
+
+## Como executar
+
+1. Execute npm install.
+2. Execute npm run dev.
+3. Abra o endereço indicado no terminal.
+
+---
+
+Projeto acadêmico de Introdução ao React - 2026.
